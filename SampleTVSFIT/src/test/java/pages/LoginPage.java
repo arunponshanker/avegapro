@@ -17,8 +17,8 @@ public class LoginPage {
 
     public void login(String user, String pass) {
 
-        driver.findElement(username).sendKeys(user);
-        driver.findElement(password).sendKeys(pass);
+        driver.findElement(username).sendKeys("TA0169");
+        driver.findElement(password).sendKeys("Tiger@2022");
         driver.findElement(loginBtn).click();
     }
 }
